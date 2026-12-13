@@ -1,11 +1,11 @@
 # TransportFever2‑Manager
 
 <div align="center">
- <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-d97706?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/varnishscreenretort5/DSDD/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-d97706?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-workflows--usage"><img src="https://img.shields.io/badge/WORKFLOW-GUIDE-dc2626?style=for-the-badge&logo=terminal&logoColor=white&labelColor=161b22" alt="WORKFLOW"></a> <a href="#-workflows--usage"><img src="https://img.shields.io/badge/ARCHIVE-READY-4f46e5?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a>
+ <a href="#-workflows--usage"><img src="https://img.shields.io/badge/DOWNLOAD-dc2626?style=for-the-badge&logo=terminal&logoColor=white&labelColor=161b22" alt="WORKFLOW"></a> <a href="#-workflows--usage"><img src="https://img.shields.io/badge/DOWNLOAD-4f46e5?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a>
  <br>
- <a href="#-overview"><img src="https://img.shields.io/badge/OVERVIEW-DOCS-e11d48?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DEFAULTS-INCLUDED-7c3aed?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=161b22" alt="DEFAULTS"></a>
+ <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-e11d48?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-7c3aed?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=161b22" alt="DEFAULTS"></a>
 </div>
 
 Transport Fever 2 – Manager is a comprehensive, user‑friendly tool that enhances the experience of managing and optimizing your Transport Fever 2 projects. Whether you’re a seasoned transport tycoon, a modder looking to streamline your workflow, or a new player eager to set up a robust network, this application provides a suite of powerful features that simplify project configuration, asset handling, and performance tuning.
